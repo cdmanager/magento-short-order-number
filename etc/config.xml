@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <sales>
+            <short_order_number>
+                <enabled>1</enabled>
+                <offset>99500000</offset>
+            </short_order_number>
+        </sales>
+    </default>
+</config>
